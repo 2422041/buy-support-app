@@ -41,6 +41,7 @@ env/
 data/raw/*
 data/processed/*
 data/external/*
+data/api_price_history/*.json
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/external/.gitkeep
